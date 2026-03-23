@@ -1,0 +1,10 @@
+# Projet Beans & Pods
+
+Ce projet analyse les ventes de café.
+
+Contenu :
+- Analyse des données avec pandas
+- Application Streamlit
+
+Objectif :
+Comprendre les ventes et proposer des recommandations.
